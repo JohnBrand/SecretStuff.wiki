@@ -1,0 +1,3 @@
+Professor Brand serves as an emotional anchor for the crew of the Endurance spaceship, providing guidance and support. His paternal bond with Amelia Brand is a poignant aspect of the narrative, revealing the human side of a man driven by reason and intellect. Despite the dark truths he conceals, Brand ultimately acknowledges his daughter's determination and bravery in the face of adversity.
+
+[Link](https://localhost/?flag=WkNURnticjRuZHNfZW00aWxfZXhwMHMzZH0=)
